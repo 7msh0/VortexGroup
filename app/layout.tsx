@@ -20,6 +20,11 @@ const cairo = Cairo({
 export const metadata: Metadata = {
   title: 'Vortex Group | Web Development',
   description: 'Building digital futures — web development, custom systems, e-commerce, and apps.',
+  icons: {
+    icon: '/img/img-artguru.png',
+    shortcut: '/img/img-artguru.png',
+    apple: '/img/img-artguru.png',
+  },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

@@ -1,3 +1,1 @@
-@'
 www.vortexgroupdev.com
-'@ | Set-Content -Path public\CNAME -Encoding UTF8
