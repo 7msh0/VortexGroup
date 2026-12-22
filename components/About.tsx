@@ -51,7 +51,7 @@ export default function About() {
               <Code2 size={20} />
             </div>
             <div>
-              <h3 className="font-semibold">{lang === 'en' ? 'Ahmed Mehgazi' : 'أحمد محجازي'}</h3>
+              <h3 className="font-semibold">{lang === 'en' ? 'Ahmed Mehjazi' : 'أحمد محجازي'}</h3>
               <p className="mt-1 text-sm text-[var(--primary)]">
                 {lang === 'en' ? 'Full Stack Developer' : 'مطور Full Stack'}
               </p>
