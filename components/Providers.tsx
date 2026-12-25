@@ -14,8 +14,8 @@ interface AppState {
 const Ctx = createContext<AppState | null>(null);
 
 export function Providers({ children }: { children: ReactNode }) {
-  const [theme, setTheme] = useState<Theme>('dark');
-  const [lang, setLang] = useState<Lang>('en');
+  const [theme, setTheme] = useState<Theme>('light');
+  const [lang, setLang] = useState<Lang>('ar');
   const [ready, setReady] = useState(false);
 
   useEffect(() => {

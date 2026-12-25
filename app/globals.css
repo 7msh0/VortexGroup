@@ -373,11 +373,6 @@ h2 {
   will-change: transform;
 }
 
-.code-cube-stage:hover .code-cube-rotator {
-  filter: drop-shadow(0 0 14px rgba(139, 92, 246, 0.3));
-  transition: filter 350ms ease;
-}
-
 .cube-face {
   position: absolute;
   display: grid;
